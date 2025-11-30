@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+<style>
+
+.header-text{
+    font-size: 40px;
+}
+
+.header-text h1 {
+    font-size: 60px;
+} 
+
+body {
+    background: #080808;
+    color: #fff;
+}
+
+.row{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+    
+ .about-col-1{
+    flex-basis: 35%;
+}
+
+.about-col-1 img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.about-col-2 {
+    flex-basis: 60%;
+
+}
+
+.sub-title{
+    font-size: 30px;
+    font-weight: 600;
+    color: #fff;
+}
+
+ #header {
+    width: 50px;
+    height: 30vh;
+    background-image: url(user,png);
+    background-size: cover;
+    background-position: center;
+}
+
+.tib-titles {
+    display: flex;
+    margin: 20px 0 40px;
+}
+
+.tab-links::after{
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: #ff004f;
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    transition: 0.5s;
+}
+
+.tab-links {
+   margin-right: 50px;
+   font-size: 18px;
+   font-weight: 500;
+   cursor: pointer;
+   position: relative;
+}
+.tab-links.active-link::after{
+width: 50px;
+}
+</style>
+</head>
+<body>
+    <div id="about">
+        
+       <div class="container">
+        <div class="row">
+            <div class="about-col-1">
+                <img src="images/user.png" >    
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+               <p>
+            I'm Creative Director and UI/UX Designer from Cadwell, Monrovia Liberia, working in web development and print media.
+            I enjoy
+            turning complex problems into simple, beautiful and intuitive designs.
+          </p>
+          <p>
+            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
+            Moreover, I
+            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
+            across your
+            message and identity in the most creative way. I created web design for many famous brand companies.
+          </p>
+          <div class="tab-title">
+           <p class="tab-links atctive-link">Skills</p>
+            <p class="tab-links"> Experience</p>
+             <p class="tab-links"> Education</p>
+        </div>
+     </div>
+       </div>
+    </div>
+</body>
+</html>
